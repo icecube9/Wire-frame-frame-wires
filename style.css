@@ -44,4 +44,88 @@ p {
   font-size: 1.5em;
 }
 body {background-color: lightgoldenrodyellow;}
+.back-link {
+    
+    display: inline-block; /* semicolon here */
+  padding: 15px 25px;     /* Bigger padding makes it look larger */
+  font-size: 20px;     /* colon here */
+    background-color: darkblue;
+    ;
+}
 
+.back-link {
+  display: inline-block !important;
+  padding: 10px 10px !important;
+  font-size: 20px !important;
+  background-color: darkblue !important;
+  color: white !important;
+  text-decoration: none !important;
+  border-radius: 3px !important;
+  cursor: pointer !important; }
+
+
+
+container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;        /* vertical center */
+  justify-content: flex-start; /* left align */
+  height: 150px;              /* same height as rectangle */
+  /* add margin or padding as needed */
+}
+.rectangles-container {
+  display: flex;           /* override to row */
+  flex-direction: row;
+  justify-content: space-between;/* arrange side-by-side */
+  gap: 130px;
+}
+  .blue-rectangle, .yellow-rectangle {
+    width: 300px;
+    height: 150px;
+    border: 4px solid;
+    background-color: white;
+    box-sizing: border-box;
+    padding: 20px;
+    text-align: center;
+  }
+  .blue-rectangle {
+    border-color: blue;
+  }
+  .yellow-rectangle {
+    border-color: goldenrod;
+    background-color: lightyellow;
+
+body.page3html {
+  background-image: url("cheerupplease.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+    .responsive-image {
+      width: 100%;
+      max-width: 300px;  /* adjust max size */
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* Container for two replacement images */
+    .replacement-container {
+      display: none;          /* hidden at first */
+      gap: 10px;              /* space between images */
+      justify-content: center; /* center images horizontally */
+      flex-wrap: wrap;        /* wrap on small screens */
+    }
+
+
+    .palette {
+      display: flex;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    .color-box {
+      width: 50px;
+      height: 50px;
+      border: 1px solid #000;
+    }
